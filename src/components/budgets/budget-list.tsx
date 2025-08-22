@@ -30,8 +30,8 @@ export function BudgetList() {
                   </div>
                   <div className="text-sm text-muted-foreground">
                     <span className={cn("font-semibold", progress > 100 ? "text-destructive" : "text-foreground")}>
-                      ${budget.spent.toFixed(2)}
-                    </span> / ${budget.amount.toFixed(2)}
+                      ₹{budget.spent.toFixed(2)}
+                    </span> / ₹{budget.amount.toFixed(2)}
                   </div>
                 </div>
                 <Progress value={progress} className={cn(progress > 100 ? "[&>div]:bg-destructive" : "")}/>

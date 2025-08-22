@@ -1,5 +1,5 @@
 import type { Transaction, Category, Budget } from './types';
-import { Utensils, Car, Ticket, ShoppingCart, HeartPulse, Home, Building, PiggyBank, Briefcase, Gift, Settings } from 'lucide-react';
+import { Utensils, Car, Ticket, ShoppingCart, HeartPulse, Home, Building, PiggyBank, Briefcase, Gift, Settings, IndianRupee } from 'lucide-react';
 
 export const categories: Category[] = [
   { id: '1', name: 'Food', icon: Utensils },
@@ -19,18 +19,18 @@ const today = new Date();
 const formatDate = (date: Date) => date.toISOString().split('T')[0];
 
 export const transactions: Transaction[] = [
-  { id: '1', date: formatDate(new Date(today.setDate(today.getDate() - 1))), description: 'Monthly Salary', amount: 5000, type: 'income', category: 'Salary' },
-  { id: '2', date: formatDate(new Date(today.setDate(today.getDate() - 2))), description: 'Grocery Store', amount: 75.5, type: 'expense', category: 'Food' },
-  { id: '3', date: formatDate(new Date(today.setDate(today.getDate() - 2))), description: 'Gas Station', amount: 40, type: 'expense', category: 'Transport' },
-  { id: '4', date: formatDate(new Date(today.setDate(today.getDate() - 3))), description: 'Movie Tickets', amount: 30, type: 'expense', category: 'Entertainment' },
-  { id: '5', date: formatDate(new Date(today.setDate(today.getDate() - 4))), description: 'New T-shirt', amount: 25, type: 'expense', category: 'Shopping' },
-  { id: '6', date: formatDate(new Date(today.setDate(today.getDate() - 5))), description: 'Monthly Rent', amount: 1500, type: 'expense', category: 'Rent' },
-  { id: '7', date: formatDate(new Date(today.setDate(today.getDate() - 5))), description: 'Electricity Bill', amount: 65, type: 'expense', category: 'Utilities' },
-  { id: '8', date: formatDate(new Date(today.setDate(today.getDate() - 6))), description: 'Pharmacy', amount: 20, type: 'expense', category: 'Health' },
-  { id: '9', date: formatDate(new Date(today.setDate(today.getDate() - 7))), description: 'Lunch with friends', amount: 55, type: 'expense', category: 'Food' },
-  { id: '10', date: formatDate(new Date(today.setDate(today.getDate() - 8))), description: 'Train ticket', amount: 15, type: 'expense', category: 'Transport' },
-  { id: '11', date: formatDate(new Date(today.setDate(today.getDate() - 10))), description: 'Contribution to Savings', amount: 500, type: 'expense', category: 'Savings' },
-  { id: '12', date: formatDate(new Date(today.setDate(today.getDate() - 12))), description: 'Birthday Gift for Mom', amount: 50, type: 'expense', category: 'Gifts' },
+  { id: '1', date: formatDate(new Date(today.setDate(today.getDate() - 1))), description: 'Monthly Salary', amount: 415000, type: 'income', category: 'Salary' },
+  { id: '2', date: formatDate(new Date(today.setDate(today.getDate() - 2))), description: 'Grocery Store', amount: 6266.5, type: 'expense', category: 'Food' },
+  { id: '3', date: formatDate(new Date(today.setDate(today.getDate() - 2))), description: 'Gas Station', amount: 3320, type: 'expense', category: 'Transport' },
+  { id: '4', date: formatDate(new Date(today.setDate(today.getDate() - 3))), description: 'Movie Tickets', amount: 2490, type: 'expense', category: 'Entertainment' },
+  { id: '5', date: formatDate(new Date(today.setDate(today.getDate() - 4))), description: 'New T-shirt', amount: 2075, type: 'expense', category: 'Shopping' },
+  { id: '6', date: formatDate(new Date(today.setDate(today.getDate() - 5))), description: 'Monthly Rent', amount: 124500, type: 'expense', category: 'Rent' },
+  { id: '7', date: formatDate(new Date(today.setDate(today.getDate() - 5))), description: 'Electricity Bill', amount: 5395, type: 'expense', category: 'Utilities' },
+  { id: '8', date: formatDate(new Date(today.setDate(today.getDate() - 6))), description: 'Pharmacy', amount: 1660, type: 'expense', category: 'Health' },
+  { id: '9', date: formatDate(new Date(today.setDate(today.getDate() - 7))), description: 'Lunch with friends', amount: 4565, type: 'expense', category: 'Food' },
+  { id: '10', date: formatDate(new Date(today.setDate(today.getDate() - 8))), description: 'Train ticket', amount: 1245, type: 'expense', category: 'Transport' },
+  { id: '11', date: formatDate(new Date(today.setDate(today.getDate() - 10))), description: 'Contribution to Savings', amount: 41500, type: 'expense', category: 'Savings' },
+  { id: '12', date: formatDate(new Date(today.setDate(today.getDate() - 12))), description: 'Birthday Gift for Mom', amount: 4150, type: 'expense', category: 'Gifts' },
 ];
 
 export const budgets: Budget[] = categories
@@ -42,16 +42,16 @@ export const budgets: Budget[] = categories
 
     let amount = 0;
     switch(category.name) {
-      case 'Food': amount = 400; break;
-      case 'Transport': amount = 150; break;
-      case 'Entertainment': amount = 100; break;
-      case 'Shopping': amount = 200; break;
-      case 'Health': amount = 100; break;
-      case 'Utilities': amount = 150; break;
-      case 'Rent': amount = 1500; break;
-      case 'Savings': amount = 500; break;
-      case 'Gifts': amount = 50; break;
-      default: amount = 75; break;
+      case 'Food': amount = 33200; break;
+      case 'Transport': amount = 12450; break;
+      case 'Entertainment': amount = 8300; break;
+      case 'Shopping': amount = 16600; break;
+      case 'Health': amount = 8300; break;
+      case 'Utilities': amount = 12450; break;
+      case 'Rent': amount = 124500; break;
+      case 'Savings': amount = 41500; break;
+      case 'Gifts': amount = 4150; break;
+      default: amount = 6225; break;
     }
 
     return {

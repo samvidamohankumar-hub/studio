@@ -4,13 +4,13 @@ import { Bar, BarChart, ResponsiveContainer, XAxis, YAxis, Tooltip, Legend } fro
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 
 const data = [
-  { name: 'Jan', income: 4000, expenses: 2400 },
-  { name: 'Feb', income: 3000, expenses: 1398 },
-  { name: 'Mar', income: 5000, expenses: 4800 },
-  { name: 'Apr', income: 4780, expenses: 3908 },
-  { name: 'May', income: 5890, expenses: 4800 },
-  { name: 'Jun', income: 4390, expenses: 3800 },
-  { name: 'Jul', income: 5490, expenses: 4300 },
+  { name: 'Jan', income: 332000, expenses: 199200 },
+  { name: 'Feb', income: 249000, expenses: 115034 },
+  { name: 'Mar', income: 415000, expenses: 398400 },
+  { name: 'Apr', income: 396740, expenses: 324364 },
+  { name: 'May', income: 488870, expenses: 398400 },
+  { name: 'Jun', income: 364370, expenses: 315400 },
+  { name: 'Jul', income: 455670, expenses: 356900 },
 ];
 
 export function IncomeExpenseChart() {
@@ -35,7 +35,7 @@ export function IncomeExpenseChart() {
               fontSize={12}
               tickLine={false}
               axisLine={false}
-              tickFormatter={(value) => `$${value}`}
+              tickFormatter={(value) => `₹${value}`}
             />
             <Tooltip
               cursor={{ fill: 'hsl(var(--muted))' }}
@@ -43,6 +43,7 @@ export function IncomeExpenseChart() {
                 backgroundColor: 'hsl(var(--background))',
                 borderColor: 'hsl(var(--border))',
               }}
+              formatter={(value: number) => `₹${value.toLocaleString()}`}
             />
             <Legend iconSize={10} />
             <Bar dataKey="income" fill="hsl(var(--accent))" name="Income" radius={[4, 4, 0, 0]} />

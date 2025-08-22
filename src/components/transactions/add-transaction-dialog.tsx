@@ -46,7 +46,7 @@ export function AddTransactionDialog() {
             <Label htmlFor="amount" className="text-right">
               Amount
             </Label>
-            <Input id="amount" type="number" placeholder="$0.00" className="col-span-3" />
+            <Input id="amount" type="number" placeholder="₹0.00" className="col-span-3" />
           </div>
           <div className="grid grid-cols-4 items-center gap-4">
             <Label htmlFor="description" className="text-right">

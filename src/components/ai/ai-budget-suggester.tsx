@@ -14,7 +14,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '.
 type SuggestedBudget = Record<string, number>;
 
 export function AIBudgetSuggester() {
-  const [income, setIncome] = useState(5000);
+  const [income, setIncome] = useState(415000);
   const [isLoading, setIsLoading] = useState(false);
   const [suggestedBudget, setSuggestedBudget] = useState<SuggestedBudget | null>(null);
   const { toast } = useToast();
@@ -68,7 +68,7 @@ export function AIBudgetSuggester() {
         </CardHeader>
         <CardContent className="space-y-4">
           <div className="space-y-2">
-            <Label htmlFor="income">Your Monthly Income</Label>
+            <Label htmlFor="income">Your Monthly Income (in Rupees)</Label>
             <Input
               id="income"
               type="number"
@@ -117,7 +117,7 @@ export function AIBudgetSuggester() {
                   {Object.entries(suggestedBudget).map(([category, amount]) => (
                     <TableRow key={category}>
                       <TableCell className="font-medium">{category}</TableCell>
-                      <TableCell className="text-right">${amount.toFixed(2)}</TableCell>
+                      <TableCell className="text-right">₹{amount.toFixed(2)}</TableCell>
                     </TableRow>
                   ))}
                 </TableBody>

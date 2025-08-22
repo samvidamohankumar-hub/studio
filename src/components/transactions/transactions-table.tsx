@@ -137,7 +137,7 @@ export function TransactionsTable() {
                       </Badge>
                     </TableCell>
                     <TableCell className={cn("text-right font-medium", transaction.type === 'income' ? 'text-accent' : 'text-destructive')}>
-                      {transaction.type === 'income' ? '+' : '-'}${transaction.amount.toFixed(2)}
+                      {transaction.type === 'income' ? '+' : '-'}₹{transaction.amount.toFixed(2)}
                     </TableCell>
                     <TableCell className="text-right hidden sm:table-cell text-muted-foreground">{transaction.date}</TableCell>
                   </TableRow>

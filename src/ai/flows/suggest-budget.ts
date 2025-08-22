@@ -46,7 +46,7 @@ const prompt = ai.definePrompt({
   name: 'suggestBudgetPrompt',
   input: {schema: SuggestBudgetInputSchema},
   output: {schema: SuggestBudgetOutputSchema},
-  prompt: `You are an AI budgeting assistant. Analyze the user's past transaction history and income to suggest a budget.
+  prompt: `You are an AI budgeting assistant. The user's currency is Rupees (₹). Analyze the user's past transaction history and income to suggest a budget.
 
 Transaction History:
 {{{transactionHistory}}}
@@ -56,7 +56,7 @@ Monthly Income: {{{income}}}
 Budget Goals (if any):
 {{{budgetGoals}}}
 
-Based on this information, suggest a budget for each category. Your suggestions should be formatted as a JSON object.
+Based on this information, suggest a budget for each category in Rupees. Your suggestions should be formatted as a JSON object.
 Consider user's income and past transaction history to come up with the categories and their amounts. If user has pre-existing budget goals take that into account as well.
 Make sure that the suggested budget fits within user's monthly income.
 
