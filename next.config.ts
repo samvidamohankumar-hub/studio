@@ -18,12 +18,6 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  devIndicators: {
-    buildActivity: false,
-  },
-  experimental: {
-    allowedNextBundlerReactRoots: ['./src'],
-  },
 };
 
 export default nextConfig;
